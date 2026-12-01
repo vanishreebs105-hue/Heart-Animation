@@ -1,3 +1,22 @@
+<div align="center">
+
+<h1>💖 Heart Trail Animation</h1>
+
+<p><i>Where creativity meets code.</i></p>
+
+<br>
+
+<a href="https://vanishreebs105-hue.github.io/Heart-Animation/heart-trial-animation/">
+  <img src="https://img.shields.io/badge/🚀_TRY_LIVE_ANIMATION-FF1493?style=for-the-badge" width="350" alt="Try Live Animation">
+</a>
+
+<h3>👆 Click above to experience the live animation</h3>
+
+<p>Interactive Experience | Live Website | No Installation Required</p>
+
+</div>
+
+---
 # 💖 Heart Trail Animation
 
 Where creativity meets code — an interactive web animation 
