@@ -1,23 +1,30 @@
 # 💖 Heart Trail Animation
 
-An interactive web animation that brings creativity
-and frontend development together through beautiful
-heart trail effects.
+Where creativity meets code — an interactive web animation 
+with beautiful heart trail effects.
+
+[![Try Live Animation](https://img.shields.io/badge/TRY_LIVE-Heart_Animation-FF1493?style=for-the-badge)](https://vanishreebs105-hue.github.io/Heart-Animation/heart-trial-animation/)
+
+**Explore the animation directly in your browser. 
+No installation required!**
+
+---
+
+## 🛠️ Technologies Used
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
----
+## ✨ Features
 
-## ✨ Project Highlights
+- Interactive heart trail effects
+- Smooth visual animations
+- Creative frontend design
+- Lightweight browser-based application
+- Hosted using GitHub Pages
 
-- Interactive heart trail animation
-- Smooth and creative visual effects
-- Lightweight frontend application
-- Engaging browser-based experience
-
-## 🎨 Visual Showcase
+## 🎨 Project Outputs
 
 ### Preview 01
 ![Output 1](outputs/o_p%201.png)
@@ -30,18 +37,12 @@ heart trail effects.
 
 ---
 
-## 🚀 How to Run
-
-1. Download or clone this repository.
-2. Open the heart-trial-animation folder.
-3. Open index.html in your browser.
-
 ## 💡 Learning Experience
 
-This project helped me explore JavaScript event
-handling, interactive animations, CSS styling
-and creative frontend development.
+Through this project, I explored interactive animations,
+JavaScript event handling, CSS styling and frontend
+deployment using GitHub Pages.
 
 ---
 
-**Where creativity meets code. 💖**
+**Built with curiosity, creativity and code. 💖**
